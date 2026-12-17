@@ -21,3 +21,9 @@ Le site est servi par l'hébergement o2switch ; GitHub reste la source.
 - `.htaccess` : redirige vers `https://pierreweill.com` (sans www), compression et cache.
 - `robots.txt`, `sitemap.xml` : pour les moteurs de recherche. Mettre à jour `<lastmod>` après une grosse modification.
 - Nouveau fichier ou dossier à la racine du site : l'ajouter à la liste de `.cpanel.yml`.
+
+## Ancienne adresse edzyphe.github.io
+
+`docs/` contient seulement une page qui renvoie vers pierreweill.com (en gardant le chemin et l'ancre des anciens liens).
+Une fois pierreweill.com en ligne : GitHub > Settings > Pages > « Deploy from a branch » > `main` et dossier `/docs`.
+`docs/` n'est pas copié chez o2switch.
