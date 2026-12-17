@@ -1,8 +1,8 @@
 ---
 # Déploiement chez o2switch (cPanel > Git Version Control > « Deploy HEAD Commit »).
-# DEPLOYPATH doit être le dossier racine du domaine, tel qu'affiché dans cPanel > Domaines.
-# Domaine principal du compte : public_html. Domaine ajouté : souvent /home/maki4534/pierreweill.com
+# DEPLOYPATH doit être le dossier racine de pierreweill.com, tel qu'affiché dans cPanel > Domaines.
+# Jamais public_html : c'est le dossier de zyphe.fr, domaine principal du compte.
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/maki4534/public_html/
+    - export DEPLOYPATH=/home/maki4534/pierreweill.com/
     - /bin/cp -R index.html style.css script.js favicon.svg robots.txt sitemap.xml .htaccess fonts media jeu $DEPLOYPATH
