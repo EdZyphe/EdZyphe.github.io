@@ -8,3 +8,16 @@ Site statique (HTML/CSS/JS, sans dépendance) publié sur GitHub Pages.
 - Sources haute définition conservées hors de ce dépôt.
 
 Prévisualiser : `python3 -m http.server` dans ce dossier, puis http://localhost:8000
+
+## Mise en ligne sur pierreweill.com (o2switch)
+
+Le site est servi par l'hébergement o2switch ; GitHub reste la source.
+
+1. Modifier le site ici, sur GitHub (branche `main`).
+2. Dans cPanel > **Git™ Version Control** > dépôt du site > **Pull or Deploy** :
+   « Update from Remote », puis « Deploy HEAD Commit ».
+   `.cpanel.yml` copie alors les fichiers du site dans le dossier racine du domaine.
+
+- `.htaccess` : redirige vers `https://pierreweill.com` (sans www), compression et cache.
+- `robots.txt`, `sitemap.xml` : pour les moteurs de recherche. Mettre à jour `<lastmod>` après une grosse modification.
+- Nouveau fichier ou dossier à la racine du site : l'ajouter à la liste de `.cpanel.yml`.
